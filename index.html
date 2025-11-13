@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Available houses – Ramesh Residency</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>🏠 Available houses – Ramesh Residency</h1>
+    <p>Scan the QR code or visit this site to check current room availability</p>
+    <div class="contacts">
+      <b>Contact 1:</b> <a href="tel:+919980518692">9980518692</a> &nbsp;|&nbsp;
+      <b>Contact 2:</b> <a href="tel:+919731060016">9731060016</a>
+    </div>
+    <input type="text" id="searchBox" placeholder="🔍 Search by floor, type or rent..." />
+  </header>
+
+  <!-- NOTE -->
+  <div class="notice">
+    💡 <strong>Note:</strong> Water bill is shared among residents. Electricity is metered individually. EV charging facility available.
+  </div>
+
+  <!-- Room List -->
+  <div class="room-container" id="roomList"></div>
+  
+  <!-- Image Gallery Modal -->
+  <div id="modal" class="modal">
+    <span class="close" id="modalClose">&times;</span>
+    <img class="modal-content" id="modalImg" />
+    <div id="caption"></div>
+    <button id="prevImg" class="gallery-btn">&lt;</button>
+    <button id="nextImg" class="gallery-btn">&gt;</button>
+  </div>
+  
+  <!-- INSTRUCTIONS/POINTS -->
+  <section class="instructions">
+    <h2>Instructions & Points</h2>
+    <ul>
+      <li>Maintain cleanliness in common areas.</li>
+      <li>Parking available for two-wheelers. Request in advance for car parking.</li>
+      <li>EV charging facility available for residents.</li>
+      <li>For any issues, contact the numbers above.</li>
+    </ul>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

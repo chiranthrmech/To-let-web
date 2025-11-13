@@ -1,0 +1,173 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f5f7fa;
+  margin: 0;
+  padding: 0;
+}
+header {
+  text-align: center;
+  margin-bottom: 10px;
+}
+.contacts {
+  margin-top: 10px;
+  margin-bottom: 10px;
+  font-size: 1.1em;
+}
+#searchBox {
+  padding: 10px 15px;
+  width: 60%;
+  max-width: 400px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  margin-top: 15px;
+}
+
+.notice {
+  background: #f8ffad;
+  color: #664d03;
+  border-left: 6px solid #d8e234;
+  padding: 12px 12px;
+  margin: 1em auto 1em auto;
+  max-width: 700px;
+  border-radius: 8px;
+  font-size: 1.07em;
+}
+
+.room-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+  padding: 20px;
+}
+
+.room-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.09);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+.lease {
+  background: #f8f0ff;
+  border-left: 5px solid #bb80ec;
+  padding: 7px 12px;
+  margin: 10px 0 8px 0;
+  border-radius: 6px;
+  color: #5a2386;
+  font-size: 16px;
+}
+.room-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.14);
+}
+
+.room-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.room-info {
+  padding: 15px;
+}
+
+.room-info h2 {
+  margin: 0;
+  font-size: 22px;
+  color: #333;
+}
+
+.room-info p {
+  margin: 5px 0;
+  color: #666;
+}
+
+.rent {
+  color: #007bff;
+  font-weight: bold;
+}
+
+.available {
+  background-color: #28a745;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  float: right;
+  margin-left: 10px;
+}
+
+.not-available {
+  background-color: #dc3545;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  float: right;
+  margin-left: 10px;
+}
+
+/* Modal (Gallery) */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 99;
+  padding-top: 60px;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.85);
+  text-align: center;
+}
+.modal-content {
+  margin: auto;
+  display: block;
+  max-width: 75vw;
+  max-height: 75vh;
+  border-radius: 12px;
+  box-shadow: 0 6px 24px #2229;
+}
+.close {
+  position: absolute;
+  top: 28px;
+  right: 42px;
+  color: #fff;
+  font-size: 34px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.gallery-btn {
+  background: #333c;
+  color: white;
+  border: none;
+  font-size: 30px;
+  padding: 8px 14px;
+  border-radius: 50%;
+  margin: 15px;
+  position: relative;
+  top: 10px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.gallery-btn:hover { background: #222; }
+
+/* Instructions Section */
+.instructions {
+  background: #fff;
+  padding: 24px 30px;
+  margin: 2em auto 2em auto;
+  max-width: 700px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+.instructions h2 { color: #0077b6; }
+.instructions ul {
+  margin: 0;
+  padding-left: 16px;
+}
+.instructions li {
+  margin-bottom: 11px;
+  font-size: 17px;
+}
